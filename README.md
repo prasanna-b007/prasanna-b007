@@ -8,8 +8,7 @@ Computer Science and Engineering student from Coimbatore, India.
 <br />
 I build full-stack web, mobile and desktop apps, with a focus on applied AI.
 
-<a href="https://www.linkedin.com/in/prasanna-b-a44414338"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:prasannabalaji0110@gmail.com"><img src="https://img.shields.io/badge/Email-FF6B2C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/prasanna-b-a44414338"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>&nbsp;<a href="mailto:prasannabalaji0110@gmail.com"><img src="https://img.shields.io/badge/Email-FF6B2C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -48,12 +47,12 @@ I build full-stack web, mobile and desktop apps, with a focus on applied AI.
 ## 📈 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=prasanna-b007&show_icons=true&hide_border=true&bg_color=120806&title_color=FF6B2C&icon_color=FF9A5C&text_color=F1E6DD" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=prasanna-b007&layout=compact&hide_border=true&bg_color=120806&title_color=FF6B2C&text_color=F1E6DD" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=prasanna-b007&show_icons=true&hide_border=true&bg_color=000000&title_color=FF6B2C&icon_color=FF9A5C&text_color=F1E6DD" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=prasanna-b007&layout=compact&hide_border=true&bg_color=000000&title_color=FF6B2C&text_color=F1E6DD" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=prasanna-b007&hide_border=true&background=120806&ring=FF6B2C&fire=FF6B2C&currStreakLabel=FF6B2C&sideLabels=F1E6DD&currStreakNum=F1E6DD&sideNums=F1E6DD&dates=9C8A80&stroke=3A2A24" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=prasanna-b007&hide_border=true&background=000000&ring=FF6B2C&fire=FF6B2C&currStreakLabel=FF6B2C&sideLabels=F1E6DD&currStreakNum=F1E6DD&sideNums=F1E6DD&dates=9C8A80&stroke=3A2A24" alt="GitHub streak" />
 </p>
 
 <p align="center">
